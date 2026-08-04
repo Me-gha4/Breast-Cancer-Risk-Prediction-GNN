@@ -77,6 +77,6 @@ The Kaplan–Meier survival curves demonstrate clear separation between the pred
 
 ### SHAP Explainability
 
-<img width="650" src="https://github.com/user-attachments/assets/02f3a779-8112-44a1-918b-dd7203cd4167" />
+<img width="650" src="figures/shap_summary.png" />
 
 The SHAP summary plot identifies the most influential clinical and genomic features contributing to the model's predictions. It illustrates both the relative importance of each feature and the impact of high and low feature values on the predicted risk, improving the interpretability of the proposed framework.
