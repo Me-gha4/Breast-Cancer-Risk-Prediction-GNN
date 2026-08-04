@@ -32,7 +32,9 @@ See `data/README.md` for details.
 
 ## Workflow
 
-<img width="650" src="figures/workflow.png" />
+<p align="center">
+  <img src="./figures/workflow.png" alt="Project Workflow" width="400"/>
+</p>
 
 ## Key Outcomes
 
@@ -69,7 +71,9 @@ The predicted survival probabilities were converted into clinically interpretabl
 ---
 ### Kaplan–Meier Survival Analysis
 
-<img width="650" src="figures/km_curve.png" />
+<p align="center">
+  <img src="./figures/km_curve.png" alt="Kaplan-Meier Survival Curve" width="500"/>
+</p>
 
 The Kaplan–Meier survival curves demonstrate clear separation between the predicted risk groups. The **Low Risk** group maintained the highest survival probability, while the **High Risk** group showed the steepest decline, indicating poorer prognosis. These results suggest that the proposed GCN framework effectively stratifies patients according to survival risk.
 
@@ -77,6 +81,8 @@ The Kaplan–Meier survival curves demonstrate clear separation between the pred
 
 ### SHAP Explainability
 
-<img width="650" src="figures/shap_summary.png" />
+<p align="center">
+  <img src="./figures/shap_summary.png" alt="SHAP Summary Plot" width="400"/>
+</p>
 
 The SHAP summary plot identifies the most influential clinical and genomic features contributing to the model's predictions. It illustrates both the relative importance of each feature and the impact of high and low feature values on the predicted risk, improving the interpretability of the proposed framework.
