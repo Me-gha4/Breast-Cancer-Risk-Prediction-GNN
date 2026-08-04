@@ -32,9 +32,7 @@ See `data/README.md` for details.
 
 ## Workflow
 
-<p align="center">
-  <img src="https://github.com/user-attachments/assets/39b00845-10b3-45b6-b46e-0f1b9ad95e4a" width="400">
-</p>
+<img width="650" src="figures/workflow.png" />
 
 ## Key Outcomes
 
@@ -71,7 +69,7 @@ The predicted survival probabilities were converted into clinically interpretabl
 ---
 ### Kaplan–Meier Survival Analysis
 
-<img width="650" src="https://github.com/user-attachments/assets/11ff2b41-a521-437d-bd11-a819edf7ff4f"  />
+<img width="650" src="figures/km_curve.png" />
 
 The Kaplan–Meier survival curves demonstrate clear separation between the predicted risk groups. The **Low Risk** group maintained the highest survival probability, while the **High Risk** group showed the steepest decline, indicating poorer prognosis. These results suggest that the proposed GCN framework effectively stratifies patients according to survival risk.
 
